@@ -34,6 +34,7 @@ export type Database = {
           pagado: boolean
           telefono: string
         }
+        ComputedFields: never
         Insert: {
           club_nivel_anterior?: string | null
           codigo_postal: string
@@ -80,6 +81,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -100,6 +102,7 @@ export type Database = {
           storage_path: string
           titulo: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
